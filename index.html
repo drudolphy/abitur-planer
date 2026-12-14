@@ -68,6 +68,10 @@ select:focus-visible,input:focus-visible,button:focus-visible,.opt:focus-visible
 .tile.good{border-color:var(--line);border-top-color:var(--ok)} .tile.good .v{color:var(--ok)}
 .tile.badt{border-color:var(--line);border-top-color:var(--bad)} .tile.badt .v{color:var(--bad)}
 [hidden]{display:none!important}
+.notice{display:grid;gap:4px;border:2px solid var(--warn);border-left-width:8px;background:#fdf3e2;border-radius:4px;padding:12px 16px}
+.notice b{font:700 17px/1.3 var(--font-display);color:var(--warn)}
+.notice p{margin:0;max-width:90ch}
+.foot .disc{display:block;font-weight:700;color:var(--warn);margin-bottom:4px}
 .savebox{display:grid;gap:10px}
 textarea{font:13px var(--font-mono);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:8px;width:100%;resize:vertical}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -125,6 +129,11 @@ td.rule{font-size:13px;color:var(--muted);min-width:200px}
 <header>
   <h1>Abitur-Planer Berufliches Gymnasium<small>BBS Idar-Oberstein – Harald-Fissler-Schule · Was du ins Abitur einbringen musst und welche Kombination die meisten Punkte bringt</small></h1>
 </header>
+
+<aside class="notice" role="note" aria-label="Wichtiger Hinweis">
+  <b>Unverbindliche Planungshilfe – keine rechtsverbindliche Auskunft</b>
+  <p>Der Abitur-Planer ist nur ein Hilfsmittel zur Orientierung. Alle Angaben, Berechnungen und Prognosen sind ohne Gewähr und nicht bindend. Maßgeblich sind allein die Abiturprüfungsordnung, deine Zeugnisse und die Entscheidungen der Prüfungskommission. Verbindliche Auskunft gibt dir die Oberstufenleitung.</p>
+</aside>
 
 <section class="sect" aria-labelledby="s1">
   <h2 id="s1"><span class="no">01</span>Deine Ausgangslage</h2>
@@ -190,6 +199,7 @@ td.rule{font-size:13px;color:var(--muted);min-width:200px}
 
 <section class="sect" aria-labelledby="sF">
   <h2 id="sF"><span class="no">04</span>Prognose: Werde ich zugelassen?</h2>
+  <p class="lead"><b>Nur eine Schätzung:</b> Die Prognose rechnet mit deinem bisherigen Schnitt weiter. Ob du zugelassen wirst, entscheidet allein die Prüfungskommission.</p>
   <div id="forecast" class="sect"></div>
 </section>
 
@@ -227,7 +237,7 @@ td.rule{font-size:13px;color:var(--muted);min-width:200px}
       <li><b>Eintritt ab 1.8.2025:</b> Achte Änderungsverordnung (25.03.2025) mit neuen Fächerkombinationstafeln; neue Durchführungs-Verwaltungsvorschrift (24.06.2025), erstmals für Jgst. 11 im Schuljahr 2025/26: bis zu <b>4 Sportkurse</b> statt 3, Pflichtkurs Spanisch/IV: bei freiwilligem Spanisch reicht ein beliebiger Kurs.</li>
     </ul></div>
   </div>
-  <p class="foot">Planungshilfe ohne Gewähr. Verbindlich sind die Abiturprüfungsordnung (AbiPrO vom 21.07.2010 i. d. j. g. F.), die Landesverordnung über das berufliche Gymnasium mit Fächerkombinationstafel, die Verwaltungsvorschrift zu ihrer Durchführung und die Beratung durch die Oberstufenleitung. Deine Noten bleiben nur in diesem Browser gespeichert. Quellen: <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2023/08-August.pdf">Amtsblatt 8/2023</a>, <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2025/Mai_Amtsblatt.pdf">Amtsblatt 5/2025</a>, <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2025/Juli_Amtsblatt.pdf">Amtsblatt 7/2025</a>, <a href="https://bildung.rlp.de/fileadmin/user_upload/bbs/Informationen_und_Materialien/Schulformbezogene_Informationen/Berufliches_Gymnasium/2019-01-30_Detail-Informationen_BGY.pdf">Detail-Informationen BGY</a>.</p>
+  <p class="foot"><span class="disc">Unverbindliche Planungshilfe ohne Gewähr – nicht rechtsverbindlich.</span> Verbindlich sind die Abiturprüfungsordnung (AbiPrO vom 21.07.2010 i. d. j. g. F.), die Landesverordnung über das berufliche Gymnasium mit Fächerkombinationstafel, die Verwaltungsvorschrift zu ihrer Durchführung und die Beratung durch die Oberstufenleitung. Deine Noten bleiben nur in diesem Browser gespeichert. Quellen: <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2023/08-August.pdf">Amtsblatt 8/2023</a>, <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2025/Mai_Amtsblatt.pdf">Amtsblatt 5/2025</a>, <a href="https://bm.rlp.de/fileadmin/09/05_Service/Dokumente/Amtsblatt/Archiv/2025/Juli_Amtsblatt.pdf">Amtsblatt 7/2025</a>, <a href="https://bildung.rlp.de/fileadmin/user_upload/bbs/Informationen_und_Materialien/Schulformbezogene_Informationen/Berufliches_Gymnasium/2019-01-30_Detail-Informationen_BGY.pdf">Detail-Informationen BGY</a>.</p>
 </section>
 </div>
 
